@@ -1,0 +1,7 @@
+name = "voyara-holidays-local"
+main = "worker.js"
+compatibility_date = "2026-12-25"
+
+[assets]
+directory = "../dist"
+binding = "ASSETS"
